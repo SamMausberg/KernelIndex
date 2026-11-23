@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-16T10:21:15.363Z",
+  "generatedAt": "2026-11-23T09:32:14.180Z",
   "sources": [
     {
       "slug": "flashinfer-bench",
       "kind": "benchmark",
       "state": "fresh",
-      "lastFetchedAt": "2026-11-16T10:16:36.343Z",
+      "lastFetchedAt": "2026-11-23T09:26:57.677Z",
       "declaredFreshnessDays": 10,
-      "snapshots": 783,
+      "snapshots": 784,
       "publishedRuns": 7526,
       "publishedServingRuns": 0
     },
@@ -15,9 +15,9 @@
       "slug": "gpumode-kernelbot",
       "kind": "leaderboard",
       "state": "fresh",
-      "lastFetchedAt": "2026-11-16T10:13:17.882Z",
+      "lastFetchedAt": "2026-11-23T09:23:18.303Z",
       "declaredFreshnessDays": 10,
-      "snapshots": 1890,
+      "snapshots": 1943,
       "publishedRuns": 9588,
       "publishedServingRuns": 0
     },
