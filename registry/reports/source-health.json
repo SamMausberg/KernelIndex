@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-14T07:55:40.144Z",
+  "generatedAt": "2026-12-21T07:49:54.119Z",
   "sources": [
     {
       "slug": "flashinfer-bench",
       "kind": "benchmark",
       "state": "fresh",
-      "lastFetchedAt": "2026-12-14T07:50:51.991Z",
+      "lastFetchedAt": "2026-12-21T07:45:20.891Z",
       "declaredFreshnessDays": 10,
-      "snapshots": 786,
+      "snapshots": 787,
       "publishedRuns": 7526,
       "publishedServingRuns": 0
     },
@@ -15,9 +15,9 @@
       "slug": "gpumode-kernelbot",
       "kind": "leaderboard",
       "state": "fresh",
-      "lastFetchedAt": "2026-12-14T06:49:36.534Z",
+      "lastFetchedAt": "2026-12-21T06:38:14.660Z",
       "declaredFreshnessDays": 10,
-      "snapshots": 2001,
+      "snapshots": 2002,
       "publishedRuns": 9588,
       "publishedServingRuns": 0
     },
@@ -34,7 +34,7 @@
     {
       "slug": "liger-kernel-bench",
       "kind": "benchmark",
-      "state": "fresh",
+      "state": "stale",
       "lastFetchedAt": "2026-11-16T10:19:27.596Z",
       "declaredFreshnessDays": 30,
       "snapshots": 4,
@@ -368,23 +368,6 @@
         "nvfp4_group_gemm: mirrored submission code carries no per-submission license; displayed under June 9 Researcher Reciprocity License v1.0 with attribution, records stay reported-only"
       ],
       "plan": "publish 0 new objects (1094 already present) into source 'gpumode-kernelbot' via the idempotent publication transaction"
-    },
-    {
-      "source": "gpumode-kernelbot",
-      "ambiguities": [],
-      "issues": [],
-      "driftWarnings": [],
-      "licenseWarnings": [
-        "conv2d_v2: mirrored submission code carries no per-submission license; displayed under June 9 Researcher Reciprocity License v1.0 with attribution, records stay reported-only",
-        "grayscale_v2: mirrored submission code carries no per-submission license; displayed under June 9 Researcher Reciprocity License v1.0 with attribution, records stay reported-only",
-        "histogram_v2: mirrored submission code carries no per-submission license; displayed under June 9 Researcher Reciprocity License v1.0 with attribution, records stay reported-only",
-        "matmul_v2: mirrored submission code carries no per-submission license; displayed under June 9 Researcher Reciprocity License v1.0 with attribution, records stay reported-only",
-        "prefixsum_v2: mirrored submission code carries no per-submission license; displayed under June 9 Researcher Reciprocity License v1.0 with attribution, records stay reported-only",
-        "sort_v2: mirrored submission code carries no per-submission license; displayed under June 9 Researcher Reciprocity License v1.0 with attribution, records stay reported-only",
-        "vectoradd_v2: mirrored submission code carries no per-submission license; displayed under June 9 Researcher Reciprocity License v1.0 with attribution, records stay reported-only",
-        "vectorsum_v2: mirrored submission code carries no per-submission license; displayed under June 9 Researcher Reciprocity License v1.0 with attribution, records stay reported-only"
-      ],
-      "plan": "publish 0 new objects (170 already present) into source 'gpumode-kernelbot' via the idempotent publication transaction"
     },
     {
       "source": "gpumode-kernelbot",

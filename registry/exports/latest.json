@@ -1,8 +1,8 @@
 {
-  "file": "catalog-2026-12-14-3aa93b2b.jsonl.zst",
-  "url": "https://raw.githubusercontent.com/SamMausberg/KernelIndex/main/registry/exports/catalog-2026-12-14-3aa93b2b.jsonl.zst",
-  "sha256": "3aa93b2b2f49fb2b7ad233a1549ec5daf83271008d0023d2fe6913777bcf1cfd",
-  "sizeBytes": 8238800,
+  "file": "catalog-2026-12-21-dbe4c4d0.jsonl.zst",
+  "url": "https://raw.githubusercontent.com/SamMausberg/KernelIndex/main/registry/exports/catalog-2026-12-21-dbe4c4d0.jsonl.zst",
+  "sha256": "dbe4c4d0e5799ee23db6e2f1d0a7055d5050240aeb29993cdea160ec11210f5a",
+  "sizeBytes": 8238372,
   "lines": 106205,
-  "generatedAt": "2026-12-14T07:56:36.114Z"
+  "generatedAt": "2026-12-21T07:50:55.766Z"
 }
